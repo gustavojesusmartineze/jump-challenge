@@ -15,10 +15,10 @@ services:
   # --- BACKEND: EXPRESS ---
   express-be:
     build: 
-      context: ./backend/express
+      context: ./backend
       dockerfile: Dockerfile.dev
     volumes:
-      - ./backend/express:/app
+      - ./backend:/app
       - /app/node_modules
     ports:
       - "3001:3001"
@@ -30,10 +30,10 @@ services:
   # --- FRONTEND: REACT (Vite) ---
   react-fe:
     build:
-      context: ./frontend/react
+      context: ./frontend
       dockerfile: Dockerfile.dev
     volumes:
-      - ./frontend/react:/app
+      - ./frontend:/app
       - /app/node_modules
     ports:
       - "5173:5173"
