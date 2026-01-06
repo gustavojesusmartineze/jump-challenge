@@ -50,6 +50,9 @@ export default function CurrencyApp() {
           <option value="GBP">GBP</option>
           <option value="JPY">JPY</option>
           <option value="MXN">MXN</option>
+          <option value="BBD">BBD</option>
+          <option value="BMD">BMD</option>
+          <option value="CAD">CAD</option>
         </select>
         <button type="submit" disabled={loading}>
           {loading ? 'Converting...' : 'Convert & Save'}
